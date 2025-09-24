@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Registro de Operador</title>
+    <link rel="stylesheet" href="STYLESregistrar.css">
+</head>
+<body>
+    <div class="container">
+        <h1>REGISTRO DE OPERADOR</h1>
+        <img src="logodiadia.png" alt="Logo Día Día" class="logo">
+
+        <div id="fecha" class="fecha"></div>
+
+        <form action="../registrar/guardar_operador.php" method="POST">
+            <input type="text" name="nombre" placeholder="Nombre" class="input" required>
+            <input type="text" name="apellidos" placeholder="Apellidos" class="input" required>
+            <input type="text" name="cedula" placeholder="Cédula" class="input" required>
+            <input type="number" name="fk_operador_administrador" placeholder="ID Administrador (FK)" class="input" required>
+            <button type="submit" class="boton">REGISTRAR</button>
+            
+        </form>
+        <a href="../administrador/opciones_admi.html"><button type="submit">REGRESAR</button></a>
+    </div>
+
+    <script>
+        const opciones = { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' };
+        const fecha = new Date().toLocaleDateString('es-ES', opciones);
+        document.getElementById("fecha").textContent = fecha;
+    </script>

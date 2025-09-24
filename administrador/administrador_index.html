@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Administrador</title>
+  <link rel="stylesheet" href="STYLESadmi.CSS">
+</head>
+<body>
+  <div class="container">
+    <h1>Ingreso del Administrador</h1>
+    
+    <img src="logodiadia.png" alt="Logo DIA DIA Montacarga" class="logo">
+    <div id="fecha"></div>
+
+    <form action="verificar_admin.php" method="POST">
+      <label for="NOMBRE">NOMBRE:</label>
+      <input type="text" name="NOMBRE" required><br><br>
+
+      <label for="CEDULA">CEDULA:</label>
+      <input type="text" name="CEDULA" required><br><br>
+
+      <input type="submit" value="INGRESAR">
+   </form>
+    <a href="../inicio_de_secion/inicio_index.html"><button type="submit">REGRESAR</button></a>
+     
+  </div>
+
+  <script>
+    // Mostrar fecha actual en español
+    const opciones = { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' };
+    const fecha = new Date().toLocaleDateString('es-ES', opciones);
+    document.getElementById("fecha").textContent = fecha;
+  </script>
+</body>
+</html>

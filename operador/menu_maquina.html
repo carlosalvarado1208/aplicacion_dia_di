@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Selector de Máquina</title>
+    <link rel="stylesheet" href="style_maqina.css">
+</head>
+<body>
+    <div class="container">
+        <h1>SELECTOR DE MÁQUINA</h1>
+        <img src="image.png" alt="Logo Día Día" class="logo">
+
+        <div id="fecha"></div>
+
+        <h2>Selecciona tu máquina</h2>
+
+        <form action="procesar_seleccion.php" method="post">
+            <!-- Select Montacargas -->
+            <label for="montacargas">Montacargas:</label>
+            <select name="montacargas" id="montacargas" required>
+                <option value="">-- Selecciona --</option>
+                <option value="1">Montacargas A</option>
+                <option value="2">Montacargas B</option>
+            </select>
+
+            <!-- Select Tractomula -->
+            <label for="tractomulas">Tractomula:</label>
+            <select name="tractomulas" id="tractomulas" required>
+                <option value="">-- Selecciona --</option>
+                <option value="1">Tractomula X</option>
+                <option value="2">Tractomula Y</option>
+            </select>
+
+            <br><br>
+            <button type="submit">Continuar</button>
+        </form>
+    </div>
+
+    <script>
+        // Mostrar fecha actual
+        const opciones = { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' };
+        const fecha = new Date().toLocaleDateString('es-ES', opciones);
+        document.getElementById("fecha").textContent = fecha;
+    </script>
+</body>
+</html>

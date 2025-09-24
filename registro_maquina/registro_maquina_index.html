@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>REGISTRAR</title>
+    <link rel="stylesheet" href="STYLESregistrar.CSS">
+</head>
+<body>
+    <div class="container">
+    <h1>PAGINA DE REGISTRO</h1>
+    <img src="logodiadia.png" alt="Logo Día Día" class="logo">
+
+    <div id="fecha"></div>
+    
+
+    <!-- Grupo de botones -->
+        <div class="botones">
+
+            <!-- Cada botón abre una nueva pestaña -->
+            
+            <a href="operador.html" target="_blank"><button class="boton">OPERADOR</button></a>
+            <a href="maquinaria.html" target="_blank"><button class="boton">MAQUINARIA</button></a>
+            
+        
+        <script>
+        const opciones = { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' };
+        const fecha = new Date().toLocaleDateString('es-ES', opciones);
+        document.getElementById("fecha").textContent = fecha;
+    </script>
+        
+    </div>
+
+<body>
+    
+</body>
+</html>

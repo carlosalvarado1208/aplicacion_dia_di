@@ -1,0 +1,70 @@
+/* Fondo general */
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #0077a3; /* azul similar al de la imagen */
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Contenedor principal */
+.container {
+    text-align: center;
+    background: transparent;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+/* Título principal */
+h1 {
+    color: black;
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+/* Imagen del logo */
+.logo {
+    width: 80px;
+    height: auto;
+    margin-bottom: 10px;
+}
+
+/* Fecha */
+#fecha {
+    margin-bottom: 15px;
+    color: black;
+    font-size: 14px;
+}
+
+/* Inputs */
+input[type="text"],
+input[type="number"] {
+    width: 280px;
+    padding: 10px;
+    margin: 8px 0;
+    border: 2px solid black;
+    border-radius: 4px;
+    font-size: 14px;
+    text-align: center;
+}
+
+/* Botón */
+button {
+    background-color: #ff6600;
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 4px;
+    margin-top: 10px;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #e65c00;
+}

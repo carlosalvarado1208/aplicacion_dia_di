@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Opciones del Administrador</title>
+  <link rel="stylesheet" href="STYLESadmi_copy.CSS">
+</head>
+<body>
+  <div class="container">
+    <h2>Bienvenido Administrador</h2>
+    <img src="logodiadia.png" alt="Logo DIA DIA Montacarga" class="logo">
+
+    <div id="fecha"></div>
+
+    <a href="../registrar/formulario_registro.html"><button class="boton">REGISTRAR OPERADOR</button></a>
+    <a href="../registro_maquina/registro_maquina_index.html"><button class="boton">REGISTRAR MAQUINA</button></a>
+    <a href="../inicio_de_secion/inicio_index.html"><button class="boton">REGRESAR</button></a>
+
+  </div>
+  <script>
+    const opciones = { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' };
+    const fecha = new Date().toLocaleDateString('es-ES', opciones);
+    document.getElementById("fecha").textContent = fecha;
+  </script>
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Operador - Día a Día</title>
+    <link rel="stylesheet" href="STYLESoperador.CSS">
+</head>
+<body>
+    <div class="container">
+        <h1>OPERADOR</h1>
+        <img src="image.png" alt="Logo Día Día" class="logo">
+
+        <!-- Fecha actual -->
+        <div id="fecha"></div>
+
+        <!-- FORMULARIO -->
+        <form action="verificar_operador.php" method="post">
+            <input type="text" name="nombre" placeholder="Ingresa su nombre" class="input" required>
+            <input type="text" name="apellidos" placeholder="Ingresa sus apellidos" class="input" required>
+            <input type="text" name="cedula" placeholder="CEDULA" class="input" id="cedula" oninput="validarCedula(this)" required>
+
+            <!-- Mensaje de alerta -->
+            <div id="mensaje" class="alerta" style="display: none;">
+                En la casilla cédula solo se admiten<br><span>números</span><br>
+                <a href="#" onclick="ocultarMensaje()">ok</a>
+            </div>
+
+            <button type="submit" class="boton">VERIFICAR</button>
+        </form>
+    </div>
+
+    <script>
+        // Mostrar fecha actual
+        const opciones = { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' };
+        const fecha = new Date().toLocaleDateString('es-ES', opciones);
+        document.getElementById("fecha").textContent = fecha;
+
+        // Validar que la cédula solo tenga números
+        function validarCedula(input) {
+            const mensaje = document.getElementById('mensaje');
+            if (/\D/.test(input.value)) {
+                mensaje.style.display = 'block';
+            } else {
+                mensaje.style.display = 'none';
+            }
+        }
+
+        // Ocultar mensaje
+        function ocultarMensaje() {
+            document.getElementById('mensaje').style.display = 'none';
+        }
+    </script>
+</body>
+</html>
